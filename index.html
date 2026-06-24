@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zeb's Developments | Property Buyer's Consultancy &amp; Personal Branding</title>
+<meta name="description" content="Zeb's Developments Pty Ltd — buyer's consultancy services for property and personal branding support for investors and developers. Sippy Downs, QLD.">
+<style>
+  :root{
+    --cream:#EFE9DC;
+    --ink:#1B2420;
+    --teal:#2F4A40;
+    --gold:#B68A4E;
+    --line:#C9BFA8;
+    --muted:#6B6457;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Courier New', ui-monospace, Menlo, monospace;
+    line-height:1.6;
+  }
+  .display{
+    font-family:Georgia, 'Times New Roman', serif;
+    font-weight:700;
+    letter-spacing:0.02em;
+  }
+  a{color:inherit;}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px;}
+
+  /* HEADER */
+  header{
+    padding:48px 0 0;
+    text-align:center;
+  }
+  header img{
+    width:220px;
+    max-width:60%;
+    display:block;
+    margin:0 auto;
+  }
+
+  /* HERO */
+  .hero{
+    text-align:center;
+    padding:24px 0 56px;
+    border-bottom:1px solid var(--line);
+  }
+  .hero h1{
+    font-size:clamp(28px,5vw,44px);
+    color:var(--ink);
+    max-width:680px;
+    margin:0 auto 18px;
+  }
+  .hero p.lede{
+    max-width:540px;
+    margin:0 auto;
+    color:var(--teal);
+    font-size:16px;
+    letter-spacing:0.03em;
+  }
+  .hero .cta{
+    display:inline-block;
+    margin-top:28px;
+    padding:14px 32px;
+    background:var(--ink);
+    color:var(--cream);
+    text-decoration:none;
+    font-size:14px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+  }
+  .hero .cta:hover{background:var(--teal);}
+
+  /* SECTION GENERIC */
+  section{
+    padding:56px 0;
+    border-bottom:1px solid var(--line);
+  }
+  section:last-of-type{border-bottom:none;}
+  .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:0.14em;
+    font-size:12px;
+    color:var(--gold);
+    margin-bottom:14px;
+  }
+  h2.display{
+    font-size:28px;
+    margin-bottom:20px;
+    color:var(--ink);
+  }
+  .two-col{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+  }
+  @media (max-width:680px){
+    .two-col{grid-template-columns:1fr;}
+  }
+  .service-block p{
+    color:var(--muted);
+    font-size:15px;
+    max-width:560px;
+  }
+  .service-block h3{
+    font-family:Georgia, serif;
+    font-size:19px;
+    margin-bottom:10px;
+    color:var(--teal);
+  }
+
+  /* FORM */
+  .form-section{
+    background:var(--ink);
+    color:var(--cream);
+  }
+  .form-section .eyebrow{color:var(--gold);}
+  .form-section h2{color:var(--cream);}
+  .form-section p.intro{
+    color:#C9C2AE;
+    max-width:520px;
+    margin-bottom:32px;
+    font-size:15px;
+  }
+  form{
+    display:grid;
+    gap:18px;
+    max-width:560px;
+  }
+  label{
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:0.1em;
+    color:var(--gold);
+    display:block;
+    margin-bottom:6px;
+  }
+  input, textarea, select{
+    width:100%;
+    background:transparent;
+    border:1px solid #4A5A52;
+    color:var(--cream);
+    padding:12px 14px;
+    font-family:inherit;
+    font-size:14px;
+  }
+  input:focus, textarea:focus, select:focus{
+    outline:2px solid var(--gold);
+    border-color:var(--gold);
+  }
+  textarea{resize:vertical;min-height:110px;}
+  button[type="submit"]{
+    justify-self:start;
+    padding:14px 32px;
+    background:var(--gold);
+    color:var(--ink);
+    border:none;
+    font-size:14px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    cursor:pointer;
+    font-family:inherit;
+  }
+  button[type="submit"]:hover{background:#cfa264;}
+  .form-note{
+    font-size:12px;
+    color:#9A9382;
+    margin-top:4px;
+  }
+
+  /* FOOTER */
+  footer{
+    padding:40px 0;
+    text-align:center;
+    font-size:13px;
+    color:var(--muted);
+  }
+  footer .biz-name{
+    color:var(--ink);
+    font-weight:700;
+    letter-spacing:0.04em;
+  }
+  footer a.tel{color:var(--teal);text-decoration:underline;}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="logo.jpg" alt="Zeb's Developments Pty Ltd logo">
+</header>
+
+<div class="wrap">
+  <section class="hero" style="border-top:none;">
+    <h1 class="display">A buyer's consultancy for property, and a brand partner for the people who build with it.</h1>
+    <p class="lede">We help clients find the right property to buy, and help investors and developers build a personal brand that earns trust before the deal does.</p>
+    <a href="#enquiry" class="cta">Enquire to work with us</a>
+  </section>
+
+  <section>
+    <div class="two-col">
+      <div class="service-block">
+        <div class="eyebrow">Property</div>
+        <h3>Buyer's consultancy</h3>
+        <p>We work for the buyer, not the seller. We help clients identify, assess, and negotiate property opportunities that match their goals — research, due diligence support, and advice through the process. We are consultants only: we don't hold a real estate licence and we don't act as the selling agent or handle legal conveyancing.</p>
+      </div>
+      <div class="service-block">
+        <div class="eyebrow">Brand</div>
+        <h3>Personal branding for investors &amp; developers</h3>
+        <p>A strong personal brand opens doors a cold approach can't. We help property investors and developers build a public presence — positioning, content direction, and consistency — so the right opportunities and partners come to them.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-section" id="enquiry" style="margin:0 -24px; padding:56px 24px;">
+    <div class="wrap" style="padding:0;">
+      <div class="eyebrow">Get in touch</div>
+      <h2 class="display">Enquire to work with us</h2>
+      <p class="intro">Tell us a little about what you're looking for — a property search, brand support, or both — and we'll be in touch.</p>
+
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone">
+        </div>
+        <div>
+          <label for="interest">What are you enquiring about?</label>
+          <select id="interest" name="interest">
+            <option>Buyer's consultancy</option>
+            <option>Personal branding</option>
+            <option>Both</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us what you're after"></textarea>
+        </div>
+        <button type="submit">Send enquiry</button>
+        <p class="form-note">We'll reply by email, usually within a couple of business days.</p>
+      </form>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p class="biz-name">ZEB'S DEVELOPMENTS PTY LTD</p>
+    <p>ACN 660 921 960</p>
+    <p>Bldg 1/30 Chancellor Village Blvd, Sippy Downs QLD 4556</p>
+    <p>Phone: <a class="tel" href="tel:0406642834">0406 642 834</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
